@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-24T08:45:13.523Z",
+    "nickname": "金子紀子",
+    "userId": "U585207e9cedef89bb7ba052b21f32346",
+    "donor": "ご近所さん 様",
+    "itemName": "クリスマスブーツ",
+    "message": "クリスマスブーツにこども達は大喜びでした。",
+    "imageUrl": "https://raw.githubusercontent.com/iknwbot/kifu/main/images/donation_image_1798102784324.jpg",
+    "siteName": "子ども食堂「だれでも」",
+    "siteURL": "https://ichikawa-kodomosyokudounw.jimdofree.com/%E6%8B%A0%E7%82%B9%E7%B4%B9%E4%BB%8B/%E3%82%82%E3%81%90%E3%82%82%E3%81%90%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB/",
+    "instagramUrl": "https://www.instagram.com/p/DhU1IeGCQgY/"
+  },
+  {
+    "timestamp": "2026-12-24T08:42:15.715Z",
+    "nickname": "金子紀子",
+    "userId": "U585207e9cedef89bb7ba052b21f32346",
+    "donor": "マルヨシ商事 様",
+    "itemName": "牛肉",
+    "message": "美味しい牛肉をたくさんいただき、ビーフストロガノフを作りました。",
+    "imageUrl": "https://raw.githubusercontent.com/iknwbot/kifu/main/images/donation_image_1798102763716.jpg",
+    "siteName": "子ども食堂「だれでも」",
+    "siteURL": "https://ichikawa-kodomosyokudounw.jimdofree.com/%E6%8B%A0%E7%82%B9%E7%B4%B9%E4%BB%8B/%E3%82%82%E3%81%90%E3%82%82%E3%81%90%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB/",
+    "instagramUrl": "https://www.instagram.com/p/DhU1GHMEzKo/"
+  },
+  {
     "timestamp": "2026-12-14T22:26:55.594Z",
     "nickname": "やすこ",
     "userId": "U9164b748f9318182d77c6b371181d47b",
