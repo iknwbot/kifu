@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-27T16:09:10.566Z",
+    "nickname": "masayoaizawa",
+    "userId": "Ubd0f6ff0746ea516d914e59e5b585e67",
+    "donor": "H 様",
+    "itemName": "野菜",
+    "message": "柏井こども食堂ふれあいひろばに、白菜と大根をご寄付いただきました。おみやげとして配布しました。\nありがとうございました！",
+    "imageUrl": "https://raw.githubusercontent.com/iknwbot/kifu/main/images/donation_image_1798390776886.jpg",
+    "siteName": "市川大野こども食堂",
+    "siteURL": "https://ichikawa-kodomosyokudounw.jimdofree.com/%E6%8B%A0%E7%82%B9%E7%B4%B9%E4%BB%8B/%E5%B8%82%E5%B7%9D%E5%A4%A7%E9%87%8E%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82/",
+    "instagramUrl": "https://www.instagram.com/p/DhdabuNDfpm/"
+  },
+  {
+    "timestamp": "2026-12-27T16:05:43.681Z",
+    "nickname": "masayoaizawa",
+    "userId": "Ubd0f6ff0746ea516d914e59e5b585e67",
+    "donor": "照千水産株式会社 様",
+    "itemName": "魚の切り身",
+    "message": "南大野こども食堂ふれあいひろばに、鮭とシイラをご寄付いただきました。おみやげとして配布しました。ありがとうございました！",
+    "imageUrl": "https://raw.githubusercontent.com/iknwbot/kifu/main/images/donation_image_1798390761280.jpg",
+    "siteName": "市川大野こども食堂",
+    "siteURL": "https://ichikawa-kodomosyokudounw.jimdofree.com/%E6%8B%A0%E7%82%B9%E7%B4%B9%E4%BB%8B/%E5%B8%82%E5%B7%9D%E5%A4%A7%E9%87%8E%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82/",
+    "instagramUrl": "https://www.instagram.com/p/DhdaZ7NGiLD/"
+  },
+  {
     "timestamp": "2026-12-24T08:45:13.523Z",
     "nickname": "金子紀子",
     "userId": "U585207e9cedef89bb7ba052b21f32346",
